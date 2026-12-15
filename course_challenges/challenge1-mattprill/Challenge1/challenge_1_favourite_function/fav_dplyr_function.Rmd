@@ -1,0 +1,40 @@
+---
+---
+---
+
+# Matt Prill
+
+# [prill.mattfb\@gmail.com](mailto:prill.mattfb@gmail.com){.email}
+
+# My favourite dplyr function
+
+# 14/10/22
+
+**Input Example**
+
+```{r eval = FALSE}
+library(dplyr)     # Importing dplyr to subset data by row with 'slice()'
+library(tidyverse) # Importing tidyverse for the piping funtion
+
+
+forest <- read.csv('C:/Users/prill/Documents/a_uni/BEE/BEEfourth.csv')  # Import data frame and assign it to an object
+
+forest_min <- forests %>%                          # Assigning piping workflow to object
+  group_by(Country) %>%                            # Selecting the column which to group by
+  arrange(Tree.cover.in.year.2000) %>%             # Orders all countries in ascending order of tree cover
+  ungroup() %>%                                    # Ungrouping previously grouped column       
+  slice_head(n = 3) %>%                            # Calls the top 3 rows of data
+  select(c(Country, Tree.cover.in.year.2000))      # Keeps only the specified columns
+```
+
+**Output**
+
+```{r eval=FALSE}
+
+# A tibble: 3 x 2
+  Country      Tree.cover.in.year.2000
+  <chr>                          <dbl>
+1 Benin                           57
+2 Togo                            86  
+3 Sierra Leone                   382
+```

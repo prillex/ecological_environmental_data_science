@@ -1,0 +1,2 @@
+## Pre-registration
+My pre-registration file can be found in this folder which was my initial plan of action to tackle the challenge. Since, I learnt as I worked through the challenge, I have produced an updated pre-registration form (actually post-registration form) to show how my initial ambitions, goals and knowledge progressed through the challenge.
